@@ -34,3 +34,16 @@ body{
     background-color: hsl(240, 100%, 5%);
     color: white;
 }
+.footer{
+    display: flex;
+    flex-direction: row;
+}
+.machine-content{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+}
+
+.pd{
+    padding-left: 15px;
+}
